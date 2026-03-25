@@ -1,0 +1,134 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-family: inherit;
+  font-weight: 500;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.small {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+.medium {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.large {
+  padding: 0.75rem 1.75rem;
+  font-size: 1rem;
+}
+
+/* Variants */
+.primary {
+  background-color: #0d1b4b;
+  color: #ffffff;
+  border-color: #0d1b4b;
+}
+
+.primary:hover:not(:disabled) {
+  background-color: #091236;
+  border-color: #091236;
+}
+
+.secondary {
+  background-color: #6c757d;
+  color: #ffffff;
+  border-color: #6c757d;
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: #5a6268;
+  border-color: #5a6268;
+}
+
+.danger {
+  background-color: #dc3545;
+  color: #ffffff;
+  border-color: #dc3545;
+}
+
+.danger:hover:not(:disabled) {
+  background-color: #c82333;
+  border-color: #c82333;
+}
+
+.success {
+  background-color: #28a745;
+  color: #ffffff;
+  border-color: #28a745;
+}
+
+.success:hover:not(:disabled) {
+  background-color: #218838;
+  border-color: #218838;
+}
+
+.outline {
+  background-color: transparent;
+  color: #0d1b4b;
+  border-color: #0d1b4b;
+}
+
+.outline:hover:not(:disabled) {
+  background-color: #0d1b4b;
+  color: #ffffff;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #0d1b4b;
+  border-color: transparent;
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: rgba(13, 27, 75, 0.08);
+}
+
+/* Full width */
+.fullWidth {
+  width: 100%;
+}
+
+/* Loading state */
+.loading {
+  pointer-events: none;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: btnSpin 0.7s linear infinite;
+  display: inline-block;
+}
+
+.iconLeft,
+.iconRight {
+  display: inline-flex;
+  align-items: center;
+}
+
+@keyframes btnSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}

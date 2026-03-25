@@ -1,0 +1,98 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d1b4b 0%, #1a3a8a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 3rem 3.5rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.errorCode {
+  font-size: 5.5rem;
+  font-weight: 900;
+  color: #0d1b4b;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  opacity: 0.12;
+}
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background-color: #dc3545;
+  border-radius: 2px;
+  margin: 0.5rem auto 1.25rem;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0d1b4b;
+  margin: 0 0 0.75rem;
+}
+
+.message {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 0 1.75rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  background-color: #0d1b4b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s;
+}
+
+.primaryBtn:hover {
+  background-color: #091236;
+}
+
+.secondaryBtn {
+  background: transparent;
+  color: #0d1b4b;
+  border: 1.5px solid #0d1b4b;
+  border-radius: 6px;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s;
+}
+
+.secondaryBtn:hover {
+  background-color: #f0f2f8;
+}
+
+.footer {
+  margin-top: 2rem;
+  font-size: 0.72rem;
+  color: #9ca3af;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

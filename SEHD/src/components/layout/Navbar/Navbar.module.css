@@ -1,0 +1,260 @@
+.navbar {
+  background: linear-gradient(135deg, #0d1b4b 0%, #152060 100%);
+  color: #ffffff;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  border-bottom: 2px solid #f0c040;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  gap: 1rem;
+  height: 68px;
+}
+
+/* ===== BRAND ===== */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.logoRing {
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 8px rgba(240, 192, 64, 0.5));
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  border-left: 1.5px solid rgba(240, 192, 64, 0.4);
+  padding-left: 0.75rem;
+}
+
+.orgName {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  line-height: 1.3;
+  max-width: 240px;
+}
+
+.divisionName {
+  font-size: 0.6rem;
+  color: #f0c040;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* ===== DIVIDER ===== */
+.divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.15);
+  flex-shrink: 0;
+}
+
+/* ===== NAV LINKS ===== */
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.navLink {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.83rem;
+  font-weight: 500;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: inherit;
+  letter-spacing: 0.01em;
+  position: relative;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: #f0c040;
+  border-radius: 2px;
+  transition: width 0.2s ease;
+}
+
+.navLink:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navLink:hover::after {
+  width: 60%;
+}
+
+.navLink.active {
+  color: #f0c040;
+  background: rgba(240, 192, 64, 0.1);
+}
+
+.navLink.active::after {
+  width: 60%;
+}
+
+.chevron {
+  opacity: 0.7;
+  transition: transform 0.2s;
+}
+
+.navLink:hover .chevron {
+  transform: translateY(1px);
+}
+
+/* ===== USER SECTION ===== */
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-shrink: 0;
+}
+
+.userCard {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 0.4rem 0.75rem 0.4rem 0.5rem;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #0d1b4b);
+  border: 2px solid #f0c040;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarInitial {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.05em;
+}
+
+.userMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+}
+
+.userName {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.userRole {
+  font-size: 0.62rem;
+  color: #f0c040;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.userDateTime {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  align-items: flex-end;
+}
+
+.userDate {
+  font-size: 0.63rem;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.02em;
+}
+
+.userTime {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.signOut {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(220, 53, 69, 0.15);
+  border: 1px solid rgba(220, 53, 69, 0.4);
+  color: #ff8a95;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.signOut:hover {
+  background: rgba(220, 53, 69, 0.3);
+  border-color: rgba(220, 53, 69, 0.7);
+  color: #ffffff;
+}
+
+@media (max-width: 1100px) {
+  .navLinks {
+    display: none;
+  }
+  .divider {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .inner {
+    padding: 0 1rem;
+    height: 58px;
+  }
+  .brandText {
+    display: none;
+  }
+  .userDateTime {
+    display: none;
+  }
+}

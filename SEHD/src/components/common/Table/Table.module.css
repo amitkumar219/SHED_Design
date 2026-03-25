@@ -1,0 +1,83 @@
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.compact .th,
+.compact .td {
+  padding: 0.35rem 0.5rem;
+}
+
+.th {
+  background-color: #f1f3f5;
+  color: #374151;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  border-bottom: 2px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.td {
+  padding: 0.45rem 0.6rem;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+  font-size: 0.8rem;
+}
+
+.tr:hover .td {
+  background-color: #f8faff;
+}
+
+.tr:last-child .td {
+  border-bottom: none;
+}
+
+.emptyCell {
+  text-align: center;
+  color: #9ca3af;
+  padding: 1.5rem;
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+/* Skeleton loading */
+.loadingContainer {
+  width: 100%;
+}
+
+.loadingRows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.5rem;
+}
+
+.skeletonRow {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.skeletonCell {
+  flex: 1;
+  height: 28px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
